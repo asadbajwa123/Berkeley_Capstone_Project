@@ -1,6 +1,6 @@
 # RF Instrument Predictive Health — Capstone Project
 
-**Author:** Asad  
+**Author:** Asad Bajwa 
 **Course:** AI/ML Capstone  
 **Dataset:** `rf_instrument_health_dataset_v2_enhanced.csv`  
 **Models:** LightGBM (primary) · Ridge · Random Forest · Logistic Regression · Decision Tree  
